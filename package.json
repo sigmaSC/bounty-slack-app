@@ -1,0 +1,11 @@
+{
+  "name": "sigmaSC-bounty-slack-app",
+  "version": "1.0.0",
+  "description": "Slack app for AI Bounty Board — channel notifications and slash commands",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "dependencies": {
+    "@slack/bolt": "^4.1.0"
+  }
+}
